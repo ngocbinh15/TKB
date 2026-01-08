@@ -185,7 +185,7 @@ input[type="date"] {
 .grid {
   display: grid;
   grid-template-columns: 110px repeat(7, 1fr);
-  grid-template-rows: 45px repeat(13, 1fr);
+  grid-template-rows: 45px repeat(10, 1fr);
   /* 13 tiết */
   gap: 2px;
   background: transparent;
@@ -237,7 +237,7 @@ input[type="date"] {
 /* Nền cho các ô trống */
 .cell.empty {
   background: #fcfdfe;
-  border: 1px solid #f0f2f5;
+  border: 1px solid #e5e8ec;
 }
 
 .cell.empty.evening {
